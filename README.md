@@ -1,6 +1,6 @@
-# Steam Advance 0.1.1
+# Steam Advance 0.1.2
 
-[Скачать / Download v0.1.1](https://github.com/vagimtemnikov2007-cmd/steam-advance/releases/tag/v0.1.1)
+[Скачать / Download v0.1.2](https://github.com/vagimtemnikov2007-cmd/steam-advance/releases/tag/v0.1.2)
 
 Steam Advance добавляет **Пресеты профиля** сразу под **Менеджером витрин** в редакторе своего профиля Steam. Сохраните текущее оформление под именем, примените другой пресет или переключитесь на чистый профиль. Перед переключением сохраняется резервная копия.
 
