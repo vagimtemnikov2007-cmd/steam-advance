@@ -1,10 +1,12 @@
-# Steam Advance 0.1.2
+# Steam Advance 0.1.3
 
-[Скачать / Download v0.1.2](https://github.com/vagimtemnikov2007-cmd/steam-advance/releases/tag/v0.1.2)
+[Скачать / Download v0.1.3](https://github.com/vagimtemnikov2007-cmd/steam-advance/releases/tag/v0.1.3)
 
 Steam Advance добавляет **Пресеты профиля** сразу под **Менеджером витрин** в редакторе своего профиля Steam. Сохраните текущее оформление под именем, примените другой пресет или переключитесь на чистый профиль. Перед переключением сохраняется резервная копия.
 
-Пресет включает имя профиля, описание, настоящее имя и регион, аватар, анимацию и рамку, избранный значок и группу, тему, фоны профиля и мини-профиля, оформление из магазина очков и доступные витрины с содержимым и порядком. Для чистого профиля используется стандартное изображение Steam и нейтральное имя «Пользователь Steam» или `Steam User`. Установка меняет только редактор. Изменения профиля отправляются в Steam при подтверждении применения пресета.
+Наведите курсор на **Средний процент завершённости игр** в витрине достижений, чтобы увидеть процент до сотых. Для расчёта Steam Advance использует прогресс игр, доступный через страницу игр Steam.
+
+Пресет включает имя профиля, описание, настоящее имя и регион, аватар, анимацию и рамку, избранный значок и группу, тему, фоны профиля и мини-профиля, оформление из магазина очков и доступные витрины с содержимым и порядком. Для чистого профиля используется стандартное изображение Steam и нейтральное имя «Пользователь Steam» или `Steam User`. Изменения профиля отправляются в Steam при подтверждении применения пресета.
 
 Steam Advance выбирает русский или английский по языку Steam. Пресеты и резервные копии хранятся локально отдельно для каждого аккаунта. Для восстановления оформления нужные предметы и витрины должны оставаться доступными в Steam.
 
@@ -27,6 +29,8 @@ Steam Advance выбирает русский или английский по �
 ## English
 
 Steam Advance adds **Profile Presets** beneath **Showcase Manager** in Steam’s profile editor. Save your current appearance as a named preset, apply a saved preset, or switch to a clean profile. Steam Advance saves a recovery copy before switching.
+
+Hover over **Avg. Game Completion Rate** in an achievement showcase to see two decimal places. Steam Advance calculates the figure using progress available on Steam’s games page.
 
 Presets include the profile name, summary, real name and location, static avatar, animation and frame, featured badge and group, theme, profile and mini-profile backgrounds, Points Shop profile bundle, and available showcases with their contents and order. The clean profile uses Steam’s default avatar image and the name `Steam User` or `Пользователь Steam`. Steam receives changes when you confirm that you want to apply a preset.
 
