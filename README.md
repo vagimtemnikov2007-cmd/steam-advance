@@ -1,10 +1,10 @@
-# Steam Advance 0.1.4
+# Steam Advance 0.1.5
 
-[Скачать / Download v0.1.4](https://github.com/vagimtemnikov2007-cmd/steam-advance/releases/tag/v0.1.4)
+[Скачать / Download v0.1.5](https://github.com/vagimtemnikov2007-cmd/steam-advance/releases/tag/v0.1.5)
 
 Steam Advance добавляет **Пресеты профиля** сразу под **Менеджером витрин** в редакторе своего профиля Steam. Сохраните текущее оформление под именем, примените другой пресет или переключитесь на чистый профиль. Перед переключением сохраняется резервная копия.
 
-Наведите курсор на **Средний процент завершённости игр** в витрине достижений, чтобы увидеть процент до сотых. Для расчёта Steam Advance использует прогресс игр, доступный через страницу игр Steam.
+Наведите курсор на **Средний процент завершённости игр** в витрине достижений, чтобы увидеть процент до сотых. Steam Advance сверяет число игр и достижений с витриной и дополняет недостающие данные из наборов достижений Steam. Если целая часть отличается, подсказка показывает оба значения. Знак ≈ означает, что данные не удалось полностью сверить.
 
 Пресет включает имя профиля, описание, настоящее имя и регион, аватар, анимацию и рамку, избранный значок и группу, тему, фоны профиля и мини-профиля, оформление из магазина очков и доступные витрины с содержимым и порядком. Для чистого профиля используется стандартное изображение Steam и нейтральное имя «Пользователь Steam» или `Steam User`. Изменения профиля отправляются в Steam при подтверждении применения пресета.
 
@@ -30,7 +30,7 @@ Steam Advance выбирает русский или английский по �
 
 Steam Advance adds **Profile Presets** beneath **Showcase Manager** in Steam’s profile editor. Save your current appearance as a named preset, apply a saved preset, or switch to a clean profile. Steam Advance saves a recovery copy before switching.
 
-Hover over **Avg. Game Completion Rate** in an achievement showcase to see two decimal places. Steam Advance calculates the figure using progress available on Steam’s games page.
+Hover over **Avg. Game Completion Rate** in an achievement showcase to see two decimal places. Steam Advance checks the game and achievement counts against the showcase and uses Steam’s achievement sets to recover missing games. If the whole percentages differ, the tooltip shows both values. The ≈ symbol marks an estimate when the counts could not be verified.
 
 Presets include the profile name, summary, real name and location, static avatar, animation and frame, featured badge and group, theme, profile and mini-profile backgrounds, Points Shop profile bundle, and available showcases with their contents and order. The clean profile uses Steam’s default avatar image and the name `Steam User` or `Пользователь Steam`. Steam receives changes when you confirm that you want to apply a preset.
 
