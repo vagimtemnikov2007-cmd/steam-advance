@@ -1,6 +1,10 @@
-# Steam Advance 0.1.5
+# Steam Advance 0.2.0
 
-[Скачать / Download v0.1.5](https://github.com/vagimtemnikov2007-cmd/steam-advance/releases/tag/v0.1.5)
+[Скачать / Download v0.2.0](https://github.com/vagimtemnikov2007-cmd/steam-advance/releases/tag/v0.2.0)
+
+В настольном Steam слева от кнопки новостей появится **счётчик игровых дней подряд**. Наведите курсор, чтобы увидеть подсказку и отметки за последние семь дней. Жёлтая кнопка означает, что сегодня вы уже играли. До первой игры сохраняется вчерашняя серия. Полностью пропущенный день обнуляет её.
+
+Счётчик учитывает игры Steam, демоверсии и игровые тесты по местной дате. Если игра запущена в полночь, засчитывается новый день. Даты хранятся локально отдельно для каждого аккаунта. При загрузке плагин сверяется с последними запусками в библиотеке. Если в папке Steam есть данные только одного аккаунта, он дополнительно читает локальный журнал запусков. Старых записей может не хватать для восстановления всей серии. Эта функция доступна только в плагине Millennium.
 
 Steam Advance добавляет **Пресеты профиля** сразу под **Менеджером витрин** в редакторе своего профиля Steam. Сохраните текущее оформление под именем, примените другой пресет или переключитесь на чистый профиль. Перед переключением сохраняется резервная копия.
 
@@ -27,6 +31,10 @@ Steam Advance выбирает русский или английский по �
 4. Войдите в Steam Community и откройте редактор своего профиля.
 
 ## English
+
+In the Steam desktop client, the number to the left of the news button shows your **play streak**. Hover to see the last seven days. Yellow means you have played today. Yesterday’s streak stays visible until you play again or miss a full day.
+
+Steam games, demos and playtests count once per local calendar day. A game running across midnight counts toward both days. Dates are stored locally per account. The plugin uses last-played dates from the library and, on single-account installations, the local Steam game process log. Older days may be missing when records are incomplete. This feature requires Millennium.
 
 Steam Advance adds **Profile Presets** beneath **Showcase Manager** in Steam’s profile editor. Save your current appearance as a named preset, apply a saved preset, or switch to a clean profile. Steam Advance saves a recovery copy before switching.
 
