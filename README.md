@@ -1,6 +1,13 @@
-# Steam Advance 0.2.0
+# Steam Advance 0.3.0
 
-[Скачать / Download v0.2.0](https://github.com/vagimtemnikov2007-cmd/steam-advance/releases/tag/v0.2.0)
+[Скачать / Download v0.3.0](https://github.com/vagimtemnikov2007-cmd/steam-advance/releases/tag/v0.3.0)
+
+Наведите курсор на **Игры** в профиле, чтобы увидеть суммарное время в часах и минутах. Наведите на **уровень**, чтобы узнать точное количество XP. Данные берутся из доступных вам страниц игр и значков Steam. Для просмотра игр может потребоваться вход в Steam.
+
+**Нажмите на уровень**, чтобы открыть рейтинг по XP. Вкладка **Мир** показывает общий рейтинг, а **Страна** предлагает страну из профиля и позволяет выбрать другую. Данные этих вкладок загружаются из [SteamSets](https://steamsets.com/leaderboards/highest-level). В таблице представлены отслеживаемые сервисом профили, доступны до 100 страниц по 50 мест. Данные сервиса могут отставать от Steam. Для загрузки рейтинга плагин передаёт SteamSets только выбранную страну и номер страницы. 
+Если SteamSets недоступен, плагин загружает [топ-2 000 Steam Tracker](https://steam-tracker.com/ranking/level) по уровню. В этом режиме страна фильтрует только эту выборку, а кнопка **Показать** в столбце XP запрашивает точный опыт у Steam. Браузерному расширению нужен доступ к steamsets.com и steam-tracker.com.
+
+На вкладке **Друзья** сравниваются владелец открытого профиля и его друзья. Поставьте галочку **Включить друзей друзей**, чтобы расширить круг. Источник для этой вкладки — Steam Community. Приватные списки и скрытый опыт недоступны. На больших списках используйте **Загрузить ещё**. Места пересчитываются по мере загрузки. Ссылка **Значки Steam** открывает обычную страницу значков.
 
 В настольном Steam слева от кнопки новостей появится **счётчик игровых дней подряд**. Наведите курсор, чтобы увидеть подсказку и отметки за последние семь дней. Жёлтая кнопка означает, что сегодня вы уже играли. До первой игры сохраняется вчерашняя серия. Полностью пропущенный день обнуляет её.
 
@@ -31,6 +38,13 @@ Steam Advance выбирает русский или английский по �
 4. Войдите в Steam Community и откройте редактор своего профиля.
 
 ## English
+
+Hover over **Games** on a profile to see total playtime in hours and minutes. Hover over the **level** to see exact XP. Steam Advance uses the games and badges visible to you. Sign in to Steam to access game data.
+
+**Click the level** to open the XP leaderboard. **Global** and **Country** use [SteamSets](https://steamsets.com/leaderboards/highest-level). The country defaults to the profile's flag when available and can be changed. These rankings cover tracked profiles, with up to 100 pages of 50 entries. The data may lag behind Steam. Leaderboard queries send only the country filter and page number to SteamSets. 
+If SteamSets is unavailable, the plugin loads the [Steam Tracker top 2,000](https://steam-tracker.com/ranking/level) by level. The country filter then applies to this list only. Use **Show** in the XP column to request exact XP from Steam. The browser extension requires access to steamsets.com and steam-tracker.com.
+
+**Friends** compares the profile owner with their Steam friends. Select **Include friends of friends** for a wider comparison. This tab uses Steam Community. Private lists and unavailable XP are excluded. Select **Load more** for large networks. Rankings update as profiles load. The **Steam badges** link opens the usual badges page.
 
 In the Steam desktop client, the number to the left of the news button shows your **play streak**. Hover to see the last seven days. Yellow means you have played today. Yesterday’s streak stays visible until you play again or miss a full day.
 
