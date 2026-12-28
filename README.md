@@ -1,6 +1,10 @@
-# Steam Advance 0.3.1
+# Steam Advance 0.4.0
 
-[Скачать / Download v0.3.1](https://github.com/vagimtemnikov2007-cmd/steam-advance/releases/tag/v0.3.1)
+[Скачать / Download v0.4.0](https://github.com/vagimtemnikov2007-cmd/steam-advance/releases/tag/v0.4.0)
+
+**Аналитика аккаунта** доступна в настольном Steam. Нажмите на число слева от кнопки новостей. В отдельном окне откроется график игрового времени, достижений, покупок и активаций, а также запусков игр. Выберите 7, 30 или 90 дней. Стрелки переключают периоды, календарь задаёт последний день. Нажимайте на показатели, чтобы скрывать и возвращать линии. Наведите курсор на день для разбивки по играм, нажмите для закрепления. Клавиши ← и → переключают дни, Esc закрывает окно.
+
+Время считается по сеансам на этом ПК. Сеанс делится по местной полуночи, одновременные игры учитываются в сумме один раз. Достижения берутся из локального кэша Steam, включая игры с ограниченными функциями профиля. Покупки и активации считаются по датам получения игр в библиотеку, включая подарки и бесплатные игры. Данные о платежах не читаются. Журналы и кэш могут быть неполными. Аналитика сохраняет локально номера игр и время сеансов отдельно для каждого аккаунта. При нескольких аккаунтах общий журнал запусков не используется.
 
 Наведите курсор на **Игры** в профиле, чтобы увидеть суммарное время в часах и минутах. Наведите на **уровень**, чтобы узнать точное количество XP. Данные берутся из доступных вам страниц игр и значков Steam. Для просмотра игр может потребоваться вход в Steam.
 
@@ -13,7 +17,7 @@
 
 Steam Advance кэширует загруженные страницы рейтинга, списки друзей, связи между игроками, XP и время в играх на пять минут. Кэш хранится локально, отдельно для каждого аккаунта, и работает после перезагрузки страницы. Когда срок истекает, данные обновляются при следующем обращении. Если хранилище недоступно, кэш работает в пределах открытой страницы.
 
-В настольном Steam слева от кнопки новостей появится **счётчик игровых дней подряд**. Наведите курсор, чтобы увидеть подсказку и отметки за последние семь дней. Жёлтая кнопка означает, что сегодня вы уже играли. До первой игры сохраняется вчерашняя серия. Полностью пропущенный день обнуляет её.
+В настольном Steam слева от кнопки новостей появится **счётчик игровых дней подряд**. Наведите курсор, чтобы увидеть подсказку с отметками за последние семь дней поверх окон Steam. Жёлтое число означает, что сегодня вы уже играли. До первой игры сохраняется вчерашняя серия. Полностью пропущенный день обнуляет её.
 
 Счётчик учитывает игры Steam, демоверсии и игровые тесты по местной дате. Если игра запущена в полночь, засчитывается новый день. Даты хранятся локально отдельно для каждого аккаунта. При загрузке плагин сверяется с последними запусками в библиотеке. Если в папке Steam есть данные только одного аккаунта, он дополнительно читает локальный журнал запусков. Старых записей может не хватать для восстановления всей серии. Эта функция доступна только в плагине Millennium.
 
@@ -43,6 +47,10 @@ Steam Advance выбирает русский или английский по �
 
 ## English
 
+**Account analytics** is available in the desktop Steam client. Click the number to the left of the news button for one chart of playtime, achievements, purchases and activations, and launches. Choose 7, 30 or 90 days. Use the arrows for previous periods or the calendar to select an end date. Click a metric to toggle it. Hover over a day for a per-game breakdown, or click to pin it. The left and right arrow keys move between days. Esc closes the window.
+
+Playtime is calculated from sessions on this PC, split at local midnight. Overlapping sessions count once toward the daily total. Achievements come from the local Steam cache and include games with limited profile features. Purchases and activations use the dates games were added to your library, including gifts and free games. No payment details are read. History may be incomplete. Steam Advance saves app IDs and session times locally per account, and skips shared launch logs on multi-account installations.
+
 Hover over **Games** on a profile to see total playtime in hours and minutes. Hover over the **level** to see exact XP. Steam Advance uses the games and badges visible to you. Sign in to Steam to access game data.
 
 **Click the level** to open the XP leaderboard. **Global** and **Country** use [SteamSets](https://steamsets.com/leaderboards/highest-level). The country defaults to the profile's flag when available and can be changed. These rankings cover tracked profiles, with up to 100 pages of 50 entries. The data may lag behind Steam. Leaderboard queries send only the country filter and page number to SteamSets.
@@ -54,7 +62,7 @@ Hover over **Friend of a friend** in the **Connection** column to see mutual fri
 
 Steam Advance caches ranking pages, friends lists, connections, XP and playtime locally for five minutes per account. The cache survives page reloads. Expired data is refreshed on the next request. If local storage is unavailable, caching is limited to the current page.
 
-In the Steam desktop client, the number to the left of the news button shows your **play streak**. Hover to see the last seven days. Yellow means you have played today. Yesterday’s streak stays visible until you play again or miss a full day.
+In the Steam desktop client, the number to the left of the news button shows your **play streak**. Hover to see the last seven days above other Steam windows. Yellow means you have played today. Yesterday’s streak stays visible until you play again or miss a full day.
 
 Steam games, demos and playtests count once per local calendar day. A game running across midnight counts toward both days. Dates are stored locally per account. The plugin uses last-played dates from the library and, on single-account installations, the local Steam game process log. Older days may be missing when records are incomplete. This feature requires Millennium.
 
